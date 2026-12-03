@@ -293,7 +293,7 @@ services:
   # LazyLibrarian
   lazylibrarian:
     container_name: lazylibrarian
-    image: linuxserver/lazylibrarian:latest@sha256:9b58481f8726b9a70abce991260f93ee5a65fd05369bf8a07769c23d8481fdd2
+    image: linuxserver/lazylibrarian:latest@sha256:a2ddcd3a1cbde4c263bfd4634818a3066ef5f4a62480cf41df1096d71f80f9bb
     restart: unless-stopped
     networks:
       - socket_proxy
