@@ -559,7 +559,7 @@ services:
   ## The Lounge IRC
   thelounge:
     container_name: thelounge
-    image: lscr.io/linuxserver/thelounge:4.5.2@sha256:a0f0419eff742407a0096fa7913fa879c9d30003f8e373a55e31f9d73c6b8695
+    image: lscr.io/linuxserver/thelounge:4.5.2@sha256:934bbd3d6bcc8a7c689e56386982a5c3d525ef855ca4fd7926245fae64227577
     restart: always
     networks:
       - socket_proxy
