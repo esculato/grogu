@@ -396,7 +396,7 @@ services:
   # PHPMyAdmin
   phpmyadmin:
     container_name: phpmyadmin
-    image: lscr.io/linuxserver/phpmyadmin:5.2.3@sha256:6e546836b4923668038180ee76029b3751db1da8c06eaec98a7a50f057160ed7
+    image: lscr.io/linuxserver/phpmyadmin:5.2.3@sha256:6af38d61629b8a961cbf206436af88d911fcbae7f94f8df8d52e24049c37a574
     restart: unless-stopped
     networks:
       - socket_proxy
