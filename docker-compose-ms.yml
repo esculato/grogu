@@ -62,7 +62,7 @@ services:
       
   agent:
     container_name: portainer_agent
-    image: portainer/agent:2.45.2@sha256:4c81dfcb3acc1271d54ca448fb5fe9c8d3bea55b9063cab83643fa1ae4142f73
+    image: portainer/agent:2.45.5@sha256:e6415d010372784d42693789b3d5f4931aa7d5edf9fa2fd3490755fedb0325da
     security_opt:
       - no-new-privileges:true
     restart: unless-stopped
@@ -79,7 +79,7 @@ services:
 
   dozzle-agent:
     container_name: dozzle_agent
-    image: amir20/dozzle:v11.3.1@sha256:ba65da5af3d2147cfc2ee68ea5a6e35b75d2dff7eeff226151a65c9d77831c02
+    image: amir20/dozzle:v11.6.3@sha256:c72706ef053551396484a067536a9784a1815e80f061c7e57aecdb366932a712
     restart: always
     command: agent
     volumes:
@@ -237,7 +237,7 @@ services:
   # Jellyfin
   jellyfin:
     container_name: jellyfin
-    image: linuxserver/jellyfin:12.2ubu2604-ls54@sha256:799509f8ef3be7037478699cc6fd14d19dd75faac5e474ed219e98ae78a5b3e4
+    image: linuxserver/jellyfin:12.4ubu2604-ls64@sha256:56ebae1f05cf14eee21da9321bc7e00f68c3522ac47091adb38b6104182710b9
     restart: unless-stopped
     networks:
       - socket_proxy
