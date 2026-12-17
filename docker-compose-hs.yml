@@ -236,7 +236,7 @@ services:
   # Portainer - WebUI for Containers
   portainer:
     container_name: portainer
-    image: portainer/portainer-ce:2.45.5@sha256:5511b5ce4f5d40edc4cacb639e1e901cb13483caebbe921fd8b2818bfe556d6a
+    image: portainer/portainer-ce:2.45.6@sha256:5f54937b7cd8db38d917f529153ad77bdd79752fc6beef9b34b45c6ef305ab9f
     security_opt:
       - no-new-privileges:true
     restart: unless-stopped
@@ -461,7 +461,7 @@ services:
   # ESPHome
   esphome:
     container_name: esphome
-    image: esphome/esphome:2026.12.0@sha256:99163a9efd7bdedea750b1f97f9d0e8c2f99a2973e5a6f29ab9f7b23621e724f
+    image: esphome/esphome:2026.12.1@sha256:b6b3e5196f1cf31bd8ea3223e45762b52aaca729a1b3e36284a4b28f21594f3e
     restart: always
     networks:
       - t3_proxy
