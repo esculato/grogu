@@ -496,6 +496,11 @@ services:
       - TZ=$TZ
     volumes:
       - $DOCKERDIR/appdata/node-red:/data
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
     labels:
       - "traefik.enable=true"
 
