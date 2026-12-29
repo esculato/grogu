@@ -88,7 +88,7 @@ services:
   # Traefik 3 - Reverse Proxy
   traefik:
     container_name: traefik
-    image: traefik:v3.8.2@sha256:941d9c397e4e3a22376d0c7d188c441375f42ff6314330a67ab9ea5a21c32968
+    image: traefik:v3.8.3@sha256:1b619d8d1a5b81c0669c88bb131d09e8fbf578f5105e6d4bc516121ef7db0a09
     security_opt:
       - no-new-privileges:true
     restart: unless-stopped
@@ -319,7 +319,7 @@ services:
   # Dozzle - Real-time Docker Log Viewer
   dozzle:
     container_name: dozzle
-    image: amir20/dozzle:v11.6.3
+    image: amir20/dozzle:v11.6.7
     security_opt:
       - no-new-privileges:true
     restart: always
@@ -461,7 +461,7 @@ services:
   # ESPHome
   esphome:
     container_name: esphome
-    image: esphome/esphome:2026.12.1@sha256:b6b3e5196f1cf31bd8ea3223e45762b52aaca729a1b3e36284a4b28f21594f3e
+    image: esphome/esphome:2026.12.2@sha256:eea26faa83dd28f3ae78484ffad7c2b60fb4816fdb3a976e91a8a19aa8537ec7
     restart: always
     networks:
       - t3_proxy
@@ -483,7 +483,7 @@ services:
   # Node-RED
   node-red:
     container_name: node-red
-    image: nodered/node-red:5.0.11@sha256:8fad872ddf9e2005aa2efb88b3f5f3a438065a6bf4ec50b9e946d52a2c101903
+    image: nodered/node-red:5.0.12@sha256:00fffe22270e5d7428240f1ba249dcb5ef7559e2744ffe0878d6d5eb94d032c8
     restart: always
     networks:
    #   - socket_proxy
