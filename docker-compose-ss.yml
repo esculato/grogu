@@ -319,8 +319,7 @@ services:
     restart: unless-stopped
     networks:
       - socket_proxy
-#      - grogu_ss
-      - t3_proxy
+      - grogu_ss
     ports:
       - 13378:80
     environment:
