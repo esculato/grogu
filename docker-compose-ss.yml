@@ -11,7 +11,7 @@ networks:
     ipam:
       config:
         - subnet: 192.168.15.0/24
-    external: true
+ #   external: true
   socket_proxy:
     name: socket_proxy
     driver: bridge
