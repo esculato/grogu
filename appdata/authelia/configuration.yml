@@ -127,7 +127,7 @@ identity_providers:
         token_endpoint_auth_method: 'client_secret_basic'
       - client_id: 'jellyfin'
         client_name: 'jellyfin'
-        client_secret: '7NF_-A3t7C4N1-QZ.C3Q5fOgM.irUJfviiQJroYNQCDpKJltYR7KSc5EShszOLm2mm_TBbhV'  # The digest of 'insecure_secret'.
+        client_secret: '$pbkdf2-sha512$310000$hFsDf9.zwYtVoFsHkPQDFg$NHoDD3f0V9gV04C3q7wpwTSb2gYYeBs0HAA7eF6EywbSFm4VPUQ9I5ZATzaI/WKv0NzfsZZx4UTLp5NeY9wkHA'  # The digest of 'insecure_secret'.
         public: false
         authorization_policy: 'two_factor'
         require_pkce: true
