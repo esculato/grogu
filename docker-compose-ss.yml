@@ -5,6 +5,13 @@ networks:
     ipam:
       config:
         - subnet: 192.168.13.0/24
+  t3_proxy:
+    name: t3_proxy
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 192.168.15.0/24
+    external: true
   socket_proxy:
     name: socket_proxy
     driver: bridge
@@ -319,7 +326,7 @@ services:
     restart: unless-stopped
     networks:
       - socket_proxy
-      - grogu_ss
+      - t3_proxy
     ports:
       - 13378:80
     environment:
