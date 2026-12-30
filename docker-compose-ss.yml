@@ -320,7 +320,7 @@ services:
     networks:
       - socket_proxy
 #      - grogu_ss
-    #  - t3_proxy
+      - t3_proxy
     ports:
       - 13378:80
     environment:
