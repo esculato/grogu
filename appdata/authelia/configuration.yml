@@ -48,6 +48,8 @@ authentication_backend:
 access_control:
   default_policy: deny
   rules:
+    - domain: 'audiobookshelf.kemeel.com'
+      policy: bypass
     # - domain:
     #     - "*.example.com"
     #     - "example.com"
@@ -70,7 +72,7 @@ session:
   remember_me: 1M
   cookies:
     - domain: 'kemeel.com'
-      authelia_url: 'https://authelia.kemeel.com'
+      authelia_url: 'https://auth.kemeel.com'
       default_redirection_url: 'https://kemeel.com'
   # AUTHELIA_REDIS_PLACEHOLDER
 
@@ -102,7 +104,7 @@ identity_providers:
     clients:
       - client_id: 'audiobookshelf'
         client_name: 'audiobookshelf'
-        client_secret: 'jeiNlnOmKjLIxe~UaIXAXsoWx411fETPFL0OfL1gmaRecJBO0jUG09m2sEkkQ3kPfWcI7AZc'  # The digest of 'insecure_secret'.
+        client_secret: '$pbkdf2-sha512$310000$tuQY0u./bznWgf./v4ELwg$1giVjwPUypiaFgywJe5OoFNa.0WZGSwcKgCgKXQ5Npx7KdrU3Y/O7qyQI9EztEovPYKhVBew029FC9RLAEg6iA'  # The digest of 'insecure_secret'.
         public: false
         authorization_policy: 'two_factor'
         require_pkce: true
